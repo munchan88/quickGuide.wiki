@@ -13,3 +13,6 @@
 ## Using **>** symbol
 1. `> sammple.txt`
 2. only one file can be created at a time
+
+## Need to gain root access
+1. `chmod u+x program_name`
