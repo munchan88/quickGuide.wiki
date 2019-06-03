@@ -16,3 +16,6 @@
 
 ## Need to gain root access
 1. `chmod u+x program_name`
+
+## Create a new folder
+1. `mkdir folder_name`
